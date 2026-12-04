@@ -1,0 +1,252 @@
+
+/* =================================
+   AI EMAIL CLEANER - BLUE THEME
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --sky: #38bdf8;
+    --navy: #102a56;
+    --background: #f1f6ff;
+    --card: #ffffff;
+    --text: #172554;
+    --muted: #64748b;
+    --border: #dbeafe;
+}
+
+/* MAIN BACKGROUND */
+
+.stApp {
+    background: var(--background);
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+}
+
+/* MAIN CONTENT */
+
+.block-container {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+    max-width: 1250px;
+}
+
+/* HEADINGS */
+
+h1 {
+    color: var(--navy) !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+h2, h3 {
+    color: #1e40af !important;
+    font-weight: 700 !important;
+}
+
+/* CAPTIONS */
+
+.stCaption,
+small {
+    color: var(--muted) !important;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #102a56 0%,
+        #164e9a 55%,
+        #2563eb 100%
+    );
+}
+
+[data-testid="stSidebar"] * {
+    color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 25px !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: 0.2s ease;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+    background: rgba(255,255,255,0.16);
+}
+
+/* METRIC CARDS */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #eaf3ff
+    );
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 5px 18px rgba(37,99,235,0.07);
+    transition: 0.25s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.13);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #475569 !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--primary) !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+}
+
+/* BUTTONS */
+
+.stButton > button {
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #0ea5e9
+    );
+    color: #ffffff !important;
+    border: none;
+    border-radius: 11px;
+    padding: 10px 18px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(37,99,235,0.16);
+}
+
+.stButton > button:hover {
+    background: linear-gradient(
+        135deg,
+        #1d4ed8,
+        #0284c7
+    );
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(37,99,235,0.25);
+}
+
+.stButton > button:focus {
+    box-shadow: 0 0 0 3px rgba(56,189,248,0.25);
+}
+
+/* INPUTS */
+
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 11px !important;
+    border-color: #bfdbfe !important;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.12) !important;
+}
+
+/* EMAIL CONTAINERS */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+/* EXPANDERS */
+
+[data-testid="stExpander"] {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+[data-testid="stExpander"] summary {
+    color: #1e40af;
+    font-weight: 600;
+}
+
+/* DIVIDERS */
+
+hr {
+    border-color: #cbdffb !important;
+}
+
+/* ALERTS */
+
+[data-testid="stAlert"] {
+    border-radius: 13px;
+    border: 1px solid #bfdbfe;
+}
+
+/* CHECKBOX */
+
+[data-testid="stCheckbox"] label {
+    color: #1e3a8a;
+    font-weight: 500;
+}
+
+/* SELECTBOX */
+
+[data-baseweb="select"] > div {
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eaf2ff;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #60a5fa;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+/* FOOTER SPACING */
+
+[data-testid="stAppViewBlockContainer"] {
+    padding-bottom: 40px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 27px !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 14px;
+    }
+}
